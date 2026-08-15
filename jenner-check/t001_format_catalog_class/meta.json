@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_format_catalog_class",
+  "source_file": "utl-importing-sas-tables-sas7bdats-and-sas7bcats-into-python-and-r-with-associared-format-catalogs.sas",
+  "source_blob_sha": "2e9a97c7581ac667c747ef6e0e2669533b2d641a",
+  "source_commit": "5d6d98907fcfeb35bd70bc23c7026d7f96a61fc6",
+  "notes": "Extracted the runnable SAS core from the author's script (the file is mostly ASCII-art banners and captured R/Python console transcripts around a small SAS kernel). Kept the proc format $sex value statement and the tmp.have data step (labels + format, built off sashelp.class(obs=4)) verbatim. Substitutions: (1) libname tmp pointed at hardcoded Windows path c:/temp -> relative ./work; (2) the author's second proc format call read 'lib=fmt' which is an undeclared libref (likely a typo for the tmp.formats catalog just created) -- corrected to 'lib=tmp.formats fmtlib' per documented PROC FORMAT FMTLIB usage (support.sas.com PROC FORMAT statement docs), which is the standard way to print a catalog's format definitions and matches the FORMAT NAME/START/END/LABEL listing shown in the author's own README transcript. Added proc print/proc contents so the run produces a checkable listing (the author's original had no explicit print step; the listing in their README came from interactive submission). Jenner's built-in sashelp.class has different sample rows (Amir/Bethany/Carlos/Diana) than real SAS's sashelp.class (Alfred/Alice/Barbara/Carol) -- expected values reflect Jenner's own dataset, captured directly from a passing run, not the author's README."
+}
