@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library TMP assigned path=./work.
+NOTE: Option FMTSEARCH changed to TMP.FORMATS.
+NOTE: PROC FORMAT library=TMP
+
+NOTE: FORMAT $sex defined (2 ranges).
+NOTE: PROC FORMAT library=TMP
+
+NOTE: Option VALIDVARNAME changed to UPCASE.
+NOTE: DATA tmp.have
+
+
+NOTE: Read 4 rows from sashelp.class.
+NOTE: Wrote tmp.have (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=tmp.have
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables
+NOTE: PROC CONTENTS data=tmp.have
+
+NOTE: PROC CONTENTS completed: 4 observations, 5 variables

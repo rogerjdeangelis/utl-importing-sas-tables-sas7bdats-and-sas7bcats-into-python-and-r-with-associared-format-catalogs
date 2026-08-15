@@ -1,0 +1,33 @@
+The FORMAT Procedure
+Format Name: $SEX
+    Start            End    Label
+        M              M    Male
+        F              F    Female
+
+  Obs  Student Name    Student Gender     Student Age     Student Height in  Student Weight lbs
+-----  --------------  -----------------  --------------  -----------------  ------------------
+    1  Amir            M                              13               61.2                  95
+    2  Bethany         F                              14               63.8                 105
+    3  Carlos          M                              12               58.5                  88
+    4  Diana           F                              11                 53                62.5
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: tmp.have
+Observations:  4
+Variables:     5
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ------------------
+  1  NAME      Char      8          Student Name
+  2  SEX       Char      1  $SEX    Student Gender
+  3  AGE        Num      8          Student Age
+  4  HEIGHT     Num      8          Student Height in
+  5  WEIGHT     Num      8          Student Weight lbs
+
+-------------------------------------------------------------------------------
+

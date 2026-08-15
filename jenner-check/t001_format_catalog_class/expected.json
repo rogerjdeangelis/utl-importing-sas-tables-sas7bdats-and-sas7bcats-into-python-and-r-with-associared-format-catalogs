@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T05:30:00Z",
+  "_captured_run_id": "r_3d17be626f074af2b1b78494abc24a84",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $sex defined (2 ranges).",
+    "NOTE: Wrote tmp.have (4 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 5 variables",
+    "NOTE: PROC CONTENTS completed: 4 observations, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
